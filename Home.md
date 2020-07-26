@@ -68,3 +68,47 @@ Explanation of each value
             * `prefabPath` -- full path to the prefab. Must start with `h3vr_data` and be lowercase. Example: `h3vr_data\streamingassets\assets_resources_objectids_weaponry_smg\thompsonm1a1` to target `ThompsonM1A1` prefab in `assets_resources_objectids_weaponry_smg` asset bundle
             * `materialName` -- name of the `Material` instance
        * for `Prefab` type, value in form `<prefabPath>` where the value is full path to the prefab. Must start with `h3vr_data` and be lowercase. Example: `h3vr_data\streamingassets\assets_resources_objectids_weaponry_smg\thompsonm1a1` to target `ThompsonM1A1` prefab in `assets_resources_objectids_weaponry_smg` asset bundle
+    * **`path`** -- Path to an asset inside the ZIP to use as replacement. For `Texture`s, this is path to the PNG file inside the archive. For meshes, prefabs and materials, the path is in form `<assetBundlePath>:<assetPath>` where `assetBundlePath` is the path to the asset bundle inside the ZIP and `assetPath` is path to the asset inside the asset bundle.
+
+## Examples of asset mappings
+
+```json
+{
+    "type": "Texture",
+    "target": "::m1a1_BaseColor:",
+    "path": "thompson.png"
+}
+```
+
+* Checks for replacements in ALL prefabs
+* Applies to all materials inside the prefab
+* Applies to textures named `m1a1_BaseColor`
+* Applies texture as `_MainTexture`
+
+
+```json
+{
+    "type": "Mesh",
+    "target": "h3vr_data\\streamingassets\\assets_resources_objectids_weaponry_smg\\thompsonm1a1_magazine:magazine_30Round:",
+    "path": "carrot:assets\\sosig_melee_crowbar.asset"
+}
+```
+
+* Only replaces meshes inside `thompsonm1a1_magazine` prefab
+* Searches for `MeshFilter` named `magazine_30Round`
+* Applies to any mesh inside the `magazine_30Round` mesh
+* The replacement mesh is inside `carrot` asset bundle under path `assets\\sosig_melee_crowbar.asset`
+
+
+```json
+{
+    "type": "Material",
+    "target": ":",
+    "path": "carrot:assets\\testmaterial.mat"
+}
+```
+
+* **Changes ALL MATERIALS**
+* **DO NOT DO THIS UNLESS YOU KNOW WHAT YOU'RE DOING**
+* The replacement material is inside `carrot` asset bundle under path `assets\\testmaterial.mat`
+
