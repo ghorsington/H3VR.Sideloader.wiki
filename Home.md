@@ -37,3 +37,21 @@ For more technically inclined, check out manifest's [schema file](https://github
   ]
 }
 ```
+
+Explanation of each value
+
+* **`manifestRevision`** -- MUST be `"1"`
+* **`guid`** -- A unique ID of the mod. Any string is a allow with the following limitations:
+    * ID must only contain **lowercase** latin characters (`a-z`) or numbers 0-9
+    * Only the following punctuation is allowed: `.`, `-`, `_`
+    * No whitespace is allowed
+* **`name`** -- Human-readable name of the mod. Must not contain newlines.
+* **`version`** -- version of the mod. Must be of form `<major>.<minor>.<fix>` as per [semver spec](https://semver.org/)
+* **`description`** -- Human-readable description of the mod. Can contain newlines.
+* **`assetMappings`** -- Tells sideloader how to find assets to replace and what assets to replace them with.
+    * **`type`** -- Type of the replacements. Allowed values are
+        * `Texture` -- the mapping targets a texture inside a prefab
+        * `Mesh` -- the mapping targets a mesh inside a prefab
+        * `Material` -- the mapping targets a material inside a prefab
+        * `Prefab` -- the mapping targets a whole prefab
+    * **`target`** -- 
