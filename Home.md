@@ -83,7 +83,7 @@ Explanation of each value
 * Checks for replacements in ALL prefabs
 * Applies to all materials inside the prefab
 * Applies to textures named `m1a1_BaseColor`
-* Applies texture as `_MainTexture`
+* Applies texture as `_MainTex`
 
 
 ```json
