@@ -54,4 +54,9 @@ Explanation of each value
         * `Mesh` -- the mapping targets a mesh inside a prefab
         * `Material` -- the mapping targets a material inside a prefab
         * `Prefab` -- the mapping targets a whole prefab
-    * **`target`** -- 
+    * **`target`** -- a template string that tells sideloader what asset to replace. The value is of form `<value1>:<value2>:<value3>...` where `<value>` defines an *optional* value that depends on the selected type. **If a value is not specified, any asset is matched**. Allowed values:
+        * for `Texture` type, value in form `<prefabPath>:<materialName>:<texName>:<texParam>` where
+            * `prefabPath` -- full path to the prefab. Must start with `h3vr_data` and be lowercase. Example: `h3vr_data\streamingassets\assets_resources_objectids_weaponry_smg\thompsonm1a1` to target `ThompsonM1A1` prefab in `assets_resources_objectids_weaponry_smg` asset bundle
+            * `materialName` -- name of the `Material` instance
+            * `texName` -- name of the texture to replace. Must be the same as defined in asset bundles (but without `.png`)
+            * `texParam` -- shader parameter name to which attach the texture. If not specified, defaults to `_MainTexture`. This allows to swap normal maps.
