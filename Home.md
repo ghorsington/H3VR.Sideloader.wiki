@@ -60,3 +60,11 @@ Explanation of each value
             * `materialName` -- name of the `Material` instance
             * `texName` -- name of the texture to replace. Must be the same as defined in asset bundles (but without `.png`)
             * `texParam` -- shader parameter name to which attach the texture. If not specified, defaults to `_MainTexture`. This allows to swap normal maps.
+       * for `Mesh` type, value in form `<prefabPath>:<meshContainerName>:<meshName>` where
+            * `prefabPath` -- full path to the prefab. Must start with `h3vr_data` and be lowercase. Example: `h3vr_data\streamingassets\assets_resources_objectids_weaponry_smg\thompsonm1a1` to target `ThompsonM1A1` prefab in `assets_resources_objectids_weaponry_smg` asset bundle
+            * `meshContainerName` -- name of the object that contains the mesh. Currently this is always the name of the `MeshFilter` object
+            * `meshName` -- name of the `Mesh` object. Usually the same as in the asset bundle
+       * for `Material` type, value in form `<prefabPath>:<materialName>` where
+            * `prefabPath` -- full path to the prefab. Must start with `h3vr_data` and be lowercase. Example: `h3vr_data\streamingassets\assets_resources_objectids_weaponry_smg\thompsonm1a1` to target `ThompsonM1A1` prefab in `assets_resources_objectids_weaponry_smg` asset bundle
+            * `materialName` -- name of the `Material` instance
+       * for `Prefab` type, value in form `<prefabPath>` where the value is full path to the prefab. Must start with `h3vr_data` and be lowercase. Example: `h3vr_data\streamingassets\assets_resources_objectids_weaponry_smg\thompsonm1a1` to target `ThompsonM1A1` prefab in `assets_resources_objectids_weaponry_smg` asset bundle
