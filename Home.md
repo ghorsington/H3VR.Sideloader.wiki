@@ -97,7 +97,7 @@ Explanation of each value
 * Only replaces meshes inside `thompsonm1a1_magazine` prefab
 * Searches for `MeshFilter` named `magazine_30Round`
 * Applies to any mesh inside the `magazine_30Round` mesh
-* The replacement mesh is inside `carrot` asset bundle under path `assets\\sosig_melee_crowbar.asset`
+* The replacement mesh is inside `carrot` asset bundle under path `assets\sosig_melee_crowbar.asset`
 
 
 ```json
@@ -110,5 +110,5 @@ Explanation of each value
 
 * **Changes ALL MATERIALS**
 * **DO NOT DO THIS UNLESS YOU KNOW WHAT YOU'RE DOING**
-* The replacement material is inside `carrot` asset bundle under path `assets\\testmaterial.mat`
+* The replacement material is inside `carrot` asset bundle under path `assets\testmaterial.mat`
 
