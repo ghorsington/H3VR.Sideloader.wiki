@@ -41,7 +41,7 @@ For more technically inclined, check out manifest's [schema file](https://github
 Explanation of each value
 
 * **`manifestRevision`** -- MUST be `"1"`
-* **`guid`** -- A unique ID of the mod. Any string is a allow with the following limitations:
+* **`guid`** -- A unique ID of the mod. Any string is a allowed with the following limitations:
     * ID must only contain **lowercase** latin characters (`a-z`) or numbers 0-9
     * Only the following punctuation is allowed: `.`, `-`, `_`
     * No whitespace is allowed
