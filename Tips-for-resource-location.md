@@ -20,6 +20,15 @@ Tells that a `Texture` type was loaded using the following parameters:
 * `materialName`: `Cal_45ACP`
 * `texName`: `Ammo_45ACP_basecolor`
 
+Another example:
+```
+[Debug  :H3VR Sideloader] ItemSpawnerID Icon: itemspawnerids\auga1:ItemSpawner_Icon_Rifle_AugA1:ItemSpawner_Icon_Rifle_AugA1
+```
+
+Icons are textures, in which case the type is `Texture` and target is
+* `prefabPath`: `itemspawnerids\auga1:ItemSpawner_Icon_Rifle_AugA1`
+* `materialName`: `ItemSpawner_Icon_Rifle_AugA1`
+* `texName`: `ItemSpawner_Icon_Rifle_AugA1`
 
 ### Dump assets
 
