@@ -130,4 +130,10 @@ Assets:
 ```
 
 
-##
+## Bundling it all together
+
+When you have the final mod folder:
+
+![Examle mod structure](https://i.imgur.com/uLtbrAL.png)
+
+Package it into a `.zip` file and change the extension to either `.h3mod` or `.hotmod`.
