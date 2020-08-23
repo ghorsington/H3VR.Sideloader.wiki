@@ -54,6 +54,9 @@ Explanation of each value
         * `Mesh` -- the mapping targets a mesh inside a prefab
         * `Material` -- the mapping targets a material inside a prefab
         * `Prefab` -- the mapping targets a whole prefab
+        * `AudioClip` -- the mapping targets an `AudioClip` instance
+        * `FVRObject` -- injects a custom `FVRObject` instance into the game. This can be a custom weapon or a general item.
+        * `ItemSpawnerID` -- injects a custom `ItemSpawnerID` into the game. This is essentially an icon visible in the item spawner for a certain object.
     * **`target`** -- a template string that tells sideloader what asset to replace. The value is of form `<value1>:<value2>:<value3>...` where `<value>` defines an *optional* value that depends on the selected type. **If a value is not specified, any asset is matched**. Allowed values:
         * for `Texture` type, value in form `<prefabPath>:<materialName>:<texName>:<texParam>` where
             * `prefabPath` -- full path to the prefab. Must start with `h3vr_data` and be lowercase. Example: `h3vr_data\streamingassets\assets_resources_objectids_weaponry_smg\thompsonm1a1` to target `ThompsonM1A1` prefab in `assets_resources_objectids_weaponry_smg` asset bundle
@@ -70,8 +73,14 @@ Explanation of each value
             * `prefabPath` -- full path to the prefab. Must start with `h3vr_data` and be lowercase. Example: `h3vr_data\streamingassets\assets_resources_objectids_weaponry_smg\thompsonm1a1` to target `ThompsonM1A1` prefab in `assets_resources_objectids_weaponry_smg` asset bundle
             * `materialName` -- name of the `Material` instance
        * for `Prefab` type, value in form `<prefabPath>` where the value is full path to the prefab. Must start with `h3vr_data` and be lowercase. Example: `h3vr_data\streamingassets\assets_resources_objectids_weaponry_smg\thompsonm1a1` to target `ThompsonM1A1` prefab in `assets_resources_objectids_weaponry_smg` asset bundle
-    * **`path`** -- Path to an asset inside the ZIP to use as replacement. For `Texture`s, this is path to the PNG file inside the archive. For meshes, prefabs and materials, the path is in form `<assetBundlePath>:<assetPath>` where `assetBundlePath` is the path to the asset bundle inside the ZIP and `assetPath` is path to the asset inside the asset bundle.
-
+       * for `AudioClip` type, value in form `<audioClipName>` where the value is the name of the AudioClip to replace.
+       * for `FVRObject` and `ItemSpawnerID`, target is empty
+    * **`path`** -- Path to an asset inside the ZIP to use as replacement. 
+        * For `Texture`s, this is path to the PNG file inside the archive.
+        * For meshes, prefabs and materials, the path is in form `<assetBundlePath>:<assetPath>` where `assetBundlePath` is the path to the asset bundle inside the ZIP and `assetPath` is path to the asset inside the asset bundle.
+        * For `AudioClip`s, this is the path to the **WAV** file in the archive. The WAV must be using PCM format.
+        * For `FVRObject` and `ItemSpawnerID`, the path is in form `<assetBundlePath>:<assetPath>` where `assetBundlePath` is the path to the asset bundle inside the ZIP and `assetPath` is path to the asset inside the asset bundle.
+ 
 ## Examples of asset mappings
 
 ```json
