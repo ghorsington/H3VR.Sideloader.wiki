@@ -137,3 +137,7 @@ When you have the final mod folder:
 ![Examle mod structure](https://i.imgur.com/uLtbrAL.png)
 
 Package it into a `.zip` file and change the extension to either `.h3mod` or `.hotmod`.
+
+## Important caveats
+
+* Only `mm.dll` files are accepted into h3mods. If you need to have extra dependencies (like `LSIIC.Core.dll`), either compile the code directly into your MonoMod patcher OR make it into a separate BepInEx plugin!
